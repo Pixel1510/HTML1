@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Personal Space</title>
+    <style>
+        :root {
+            --bg-color: #000000;
+            --text-primary: #ffffff;
+            --text-secondary: #8e8e93;
+            --button-bg: #ffffff;
+            --button-text: #000000;
+            --border-light: rgba(255, 255, 255, 0.15); /* Dezente Linie */
+            --border-bright: rgba(255, 255, 255, 0.8); /* Die neue Rahmenlinie */
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: fadeIn 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Der optimierte Kreis mit weißer Rahmenlinie */
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            border: 1px solid var(--border-bright); /* Dein Wunsch: Die weiße Rahmenlinie */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            /* Subtiler Glow-Effekt nach außen */
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .icon-circle svg {
+            color: var(--text-primary);
+            width: 30px;
+            height: 30px;
+            /* Ein hauchdünner Schatten für den Pfeil */
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            margin: 0 0 12px 0;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin: 0 0 48px 0;
+            max-width: 280px;
+        }
+
+        /* Der Apple-Pill-Button */
+        .cta-button {
+            display: block;
+            width: 100%;
+            background-color: var(--button-bg);
+            color: var(--button-text);
+            text-decoration: none;
+            padding: 18px 0;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+        }
+
+        .cta-button:hover {
+            background-color: #f2f2f7;
+            transform: scale(1.02);
+        }
+
+        .cta-button:active {
+            transform: scale(0.96);
+            opacity: 0.9;
+        }
+
+        .footer-text {
+            position: absolute;
+            bottom: 40px;
+            font-size: 0.7rem;
+            color: #444;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="icon-circle">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+        </div>
+
+        <h1>Willkommen</h1>
+        <p>Das ist meine persönliche Website Tippe Öffnen um Fortzufahren</p>
+
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="cta-button">
+            Öffnen
+        </a>
+    </div>
+
+    <div class="footer-text">
+        &copy; 2026 Space Directory
+    </div>
+
+</body>
+</html>
